@@ -1,0 +1,5 @@
+{
+  "name": "@sana/notification-worker",
+  "private": true,
+  "type": "module"
+}

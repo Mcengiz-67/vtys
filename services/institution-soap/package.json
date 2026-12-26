@@ -1,0 +1,9 @@
+{
+  "name": "@sana/institution-soap",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "soap": "1.6.2",
+    "zod": "4.6.7"
+  }
+}

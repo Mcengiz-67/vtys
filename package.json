@@ -1,0 +1,53 @@
+{
+  "name": "sana-uygun",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "24.16.x",
+    "npm": "11.13.x"
+  },
+  "packageManager": "npm@11.13.0",
+  "workspaces": [
+    "apps/*",
+    "services/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env scripts/dev.mjs",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit && npm run typecheck -w @sana/web",
+    "build": "npm run build -w @sana/web",
+    "db:migrate": "node --env-file-if-exists=.env db/migrate.ts",
+    "db:seed": "node --env-file-if-exists=.env db/seed.ts",
+    "db:sync-events": "node --env-file-if-exists=.env db/sync-live-events.ts",
+    "test:smoke": "node --test tests/smoke.test.mjs",
+    "test:compose": "node --test tests/compose.config.test.mjs",
+    "test:compose:runtime": "node --test tests/compose.runtime.test.mjs",
+    "test:catalog:live": "node --env-file-if-exists=.env --test tests/live-catalog.test.mjs",
+    "test:sql": "node --env-file-if-exists=.env --test db/tests/rubric.test.ts",
+    "test:unit": "vitest run tests/unit",
+    "test:integration": "node --env-file-if-exists=.env --test tests/integration/*.test.ts",
+    "test:ors:live": "node --env-file-if-exists=.env --test tests/external/ors.test.ts",
+    "test:e2e": "node --env-file-if-exists=.env node_modules/@playwright/test/cli.js test",
+    "db:performance": "node --env-file-if-exists=.env db/tests/performance.ts"
+  },
+  "devDependencies": {
+    "@eslint/js": "9.39.1",
+    "@playwright/test": "1.66.0",
+    "@types/express": "5.0.5",
+    "@types/jsonwebtoken": "9.0.10",
+    "@types/node": "24.10.1",
+    "@types/pg": "8.15.6",
+    "@types/swagger-ui-express": "4.1.8",
+    "eslint": "9.39.1",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.75.0",
+    "vitest": "4.1.12"
+  },
+  "dependencies": {
+    "entities": "7.0.1",
+    "parse5": "8.0.0",
+    "read-excel-file": "9.3.29"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "@sana/web",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "typecheck": "vue-tsc --noEmit"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "4.1.17",
+    "@types/leaflet": "1.9.21",
+    "@vitejs/plugin-vue": "6.0.2",
+    "leaflet": "1.9.4",
+    "pinia": "3.0.3",
+    "tailwindcss": "4.1.17",
+    "vite": "7.3.8",
+    "vue": "3.5.47",
+    "vue-router": "4.5.1",
+    "vue-tsc": "3.1.5"
+  }
+}
