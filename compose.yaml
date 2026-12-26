@@ -12,5 +12,13 @@ services:
       interval: 3s
       timeout: 3s
       retries: 20
+  api-gateway:
+    build: .
+    env_file: .env
+    environment: { IN_COMPOSE: "1" }
+    command: ["node", "apps/api-gateway/src/index.ts"]
+    ports: ["127.0.0.1:4000:4000"]
+    depends_on:
+      db: { condition: service_healthy }
 volumes:
   postgres:
