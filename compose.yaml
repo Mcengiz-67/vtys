@@ -27,5 +27,13 @@ services:
     command: ["npm", "run", "db:migrate"]
     depends_on:
       db: { condition: service_healthy }
+  web:
+    build: .
+    environment:
+      VITE_GATEWAY_TARGET: http://api-gateway:4000
+    command: ["npm", "run", "dev", "-w", "@sana/web"]
+    ports: ["127.0.0.1:5173:5173"]
+    depends_on:
+      api-gateway: { condition: service_started }
 volumes:
   postgres:
