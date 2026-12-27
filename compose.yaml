@@ -20,5 +20,12 @@ services:
     ports: ["127.0.0.1:4000:4000"]
     depends_on:
       db: { condition: service_healthy }
+  migrate:
+    build: .
+    env_file: .env
+    environment: { IN_COMPOSE: "1" }
+    command: ["npm", "run", "db:migrate"]
+    depends_on:
+      db: { condition: service_healthy }
 volumes:
   postgres:
