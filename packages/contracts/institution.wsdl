@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions xmlns="http://schemas.xmlsoap.org/wsdl/" xmlns:tns="urn:sana-uygun:institution:v1" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" targetNamespace="urn:sana-uygun:institution:v1">
+<types><xsd:schema targetNamespace="urn:sana-uygun:institution:v1" elementFormDefault="qualified">
+<xsd:complexType name="Requirement"><xsd:sequence><xsd:element name="kind" type="xsd:string" minOccurs="1" maxOccurs="1"/>
+<xsd:element name="value" type="xsd:string" minOccurs="0" maxOccurs="1"/>
+<xsd:element name="description" type="xsd:string" minOccurs="1" maxOccurs="1"/>
+<xsd:element name="operator" type="xsd:string" minOccurs="1" maxOccurs="1"/>
+<xsd:element name="required" type="xsd:boolean" minOccurs="1" maxOccurs="1"/></xsd:sequence></xsd:complexType>
+<xsd:complexType name="Document"><xsd:sequence><xsd:element name="name" type="xsd:string" minOccurs="1" maxOccurs="1"/>
+<xsd:element name="required" type="xsd:boolean" minOccurs="1" maxOccurs="1"/></xsd:sequence></xsd:complexType>
+<xsd:complexType name="EventInput"><xsd:sequence><xsd:element name="categoryId" type="xsd:string" minOccurs="0" maxOccurs="1"/>
+<xsd:element name="cityId" type="xsd:string" minOccurs="0" maxOccurs="1"/>
+<xsd:element name="districtId" type="xsd:string" minOccurs="0" maxOccurs="1"/>
+<xsd:element name="venueId" type="xsd:string" minOccurs="0" maxOccurs="1"/>
+<xsd:element name="title" type="xsd:string" minOccurs="0" maxOccurs="1"/>
+<xsd:element name="description" type="xsd:string" minOccurs="0" maxOccurs="1"/>
+<xsd:element name="startsAt" type="xsd:string" minOccurs="0" maxOccurs="1"/>
+<xsd:element name="endsAt" type="xsd:string" minOccurs="0" maxOccurs="1"/>
+<xsd:element name="feeMinor" type="xsd:long" minOccurs="0" maxOccurs="1"/>
+<xsd:element name="capacity" type="xsd:int" minOccurs="0" maxOccurs="1"/>
+<xsd:element name="minAge" type="xsd:int" minOccurs="0" maxOccurs="1"/>
+<xsd:element name="maxAge" type="xsd:int" minOccurs="0" maxOccurs="1"/>
+<xsd:element name="applicationRequired" type="xsd:string" minOccurs="0" maxOccurs="1"/>
+<xsd:element name="applicationDeadline" type="xsd:string" minOccurs="0" maxOccurs="1"/>
+<xsd:element name="applicationUrl" type="xsd:string" minOccurs="0" maxOccurs="1"/>
+<xsd:element name="requirementsStatus" type="xsd:string" minOccurs="0" maxOccurs="1"/>
+<xsd:element name="environment" type="xsd:string" minOccurs="0" maxOccurs="1"/>
+<xsd:element name="accessibilityInfo" type="xsd:string" minOccurs="0" maxOccurs="1"/>
+<xsd:element name="status" type="xsd:string" minOccurs="0" maxOccurs="1"/>
+<xsd:element name="clear" type="xsd:string" minOccurs="0" maxOccurs="unbounded"/>
+<xsd:element name="requirements" type="tns:Requirement" minOccurs="0" maxOccurs="unbounded"/>
+<xsd:element name="documents" type="tns:Document" minOccurs="0" maxOccurs="unbounded"/>
+<xsd:element name="interestIds" type="xsd:string" minOccurs="0" maxOccurs="unbounded"/>
+<xsd:element name="replaceRequirements" type="xsd:boolean" minOccurs="0" maxOccurs="1"/>
+<xsd:element name="replaceDocuments" type="xsd:boolean" minOccurs="0" maxOccurs="1"/>
+<xsd:element name="replaceInterests" type="xsd:boolean" minOccurs="0" maxOccurs="1"/></xsd:sequence></xsd:complexType>
+<xsd:complexType name="EventRecord"><xsd:sequence><xsd:element name="id" type="xsd:string" minOccurs="1" maxOccurs="1"/>
+<xsd:element name="institutionId" type="xsd:string" minOccurs="1" maxOccurs="1"/>
+<xsd:element name="categoryId" type="xsd:string" minOccurs="0" maxOccurs="1"/>
+<xsd:element name="cityId" type="xsd:string" minOccurs="0" maxOccurs="1"/>
+<xsd:element name="districtId" type="xsd:string" minOccurs="0" maxOccurs="1"/>
+<xsd:element name="venueId" type="xsd:string" minOccurs="0" maxOccurs="1"/>
+<xsd:element name="title" type="xsd:string" minOccurs="0" maxOccurs="1"/>
+<xsd:element name="description" type="xsd:string" minOccurs="0" maxOccurs="1"/>
+<xsd:element name="startsAt" type="xsd:string" minOccurs="0" maxOccurs="1"/>
+<xsd:element name="endsAt" type="xsd:string" minOccurs="0" maxOccurs="1"/>
+<xsd:element name="feeMinor" type="xsd:long" minOccurs="0" maxOccurs="1"/>
+<xsd:element name="capacity" type="xsd:int" minOccurs="0" maxOccurs="1"/>
+<xsd:element name="minAge" type="xsd:int" minOccurs="0" maxOccurs="1"/>
+<xsd:element name="maxAge" type="xsd:int" minOccurs="0" maxOccurs="1"/>
+<xsd:element name="applicationRequired" type="xsd:string" minOccurs="0" maxOccurs="1"/>
+<xsd:element name="applicationDeadline" type="xsd:string" minOccurs="0" maxOccurs="1"/>
+<xsd:element name="applicationUrl" type="xsd:string" minOccurs="0" maxOccurs="1"/>
+<xsd:element name="requirementsStatus" type="xsd:string" minOccurs="0" maxOccurs="1"/>
+<xsd:element name="environment" type="xsd:string" minOccurs="0" maxOccurs="1"/>
+<xsd:element name="accessibilityInfo" type="xsd:string" minOccurs="0" maxOccurs="1"/>
+<xsd:element name="status" type="xsd:string" minOccurs="0" maxOccurs="1"/>
+<xsd:element name="version" type="xsd:int" minOccurs="1" maxOccurs="1"/>
+<xsd:element name="demo" type="xsd:boolean" minOccurs="1" maxOccurs="1"/>
+<xsd:element name="updatedAt" type="xsd:string" minOccurs="1" maxOccurs="1"/>
+<xsd:element name="requirements" type="tns:Requirement" minOccurs="0" maxOccurs="unbounded"/>
+<xsd:element name="documents" type="tns:Document" minOccurs="0" maxOccurs="unbounded"/>
+<xsd:element name="interestIds" type="xsd:string" minOccurs="0" maxOccurs="unbounded"/></xsd:sequence></xsd:complexType>
+<xsd:complexType name="Institution"><xsd:sequence><xsd:element name="id" type="xsd:string" minOccurs="1" maxOccurs="1"/>
+<xsd:element name="name" type="xsd:string" minOccurs="1" maxOccurs="1"/>
+<xsd:element name="cityId" type="xsd:string" minOccurs="1" maxOccurs="1"/>
+<xsd:element name="officialUrl" type="xsd:string" minOccurs="0" maxOccurs="1"/>
+<xsd:element name="verificationStatus" type="xsd:string" minOccurs="1" maxOccurs="1"/>
+<xsd:element name="demo" type="xsd:boolean" minOccurs="1" maxOccurs="1"/></xsd:sequence></xsd:complexType>
+<xsd:complexType name="Statistics"><xsd:sequence><xsd:element name="id" type="xsd:string" minOccurs="1" maxOccurs="1"/>
+<xsd:element name="name" type="xsd:string" minOccurs="1" maxOccurs="1"/>
+<xsd:element name="eventCount" type="xsd:long" minOccurs="1" maxOccurs="1"/>
+<xsd:element name="activeEvents" type="xsd:long" minOccurs="1" maxOccurs="1"/>
+<xsd:element name="impressions" type="xsd:long" minOccurs="1" maxOccurs="1"/>
+<xsd:element name="views" type="xsd:long" minOccurs="1" maxOccurs="1"/>
+<xsd:element name="clicks" type="xsd:long" minOccurs="1" maxOccurs="1"/>
+<xsd:element name="clickedExposures" type="xsd:long" minOccurs="1" maxOccurs="1"/>
+<xsd:element name="ctr" type="xsd:decimal" minOccurs="0" maxOccurs="1"/></xsd:sequence></xsd:complexType>
+<xsd:element name="GetInstitution"><xsd:complexType><xsd:sequence><xsd:element name="institutionId" type="xsd:string" minOccurs="1" maxOccurs="1"/></xsd:sequence></xsd:complexType></xsd:element>
+<xsd:element name="GetInstitutionResponse"><xsd:complexType><xsd:sequence><xsd:element name="institution" type="tns:Institution" minOccurs="1" maxOccurs="1"/></xsd:sequence></xsd:complexType></xsd:element>
+<xsd:element name="ListInstitutionEvents"><xsd:complexType><xsd:sequence><xsd:element name="institutionId" type="xsd:string" minOccurs="1" maxOccurs="1"/>
+<xsd:element name="page" type="xsd:int" minOccurs="0" maxOccurs="1"/>
+<xsd:element name="pageSize" type="xsd:int" minOccurs="0" maxOccurs="1"/></xsd:sequence></xsd:complexType></xsd:element>
+<xsd:element name="ListInstitutionEventsResponse"><xsd:complexType><xsd:sequence><xsd:element name="items" type="tns:EventRecord" minOccurs="0" maxOccurs="unbounded"/>
+<xsd:element name="total" type="xsd:int" minOccurs="1" maxOccurs="1"/>
+<xsd:element name="page" type="xsd:int" minOccurs="1" maxOccurs="1"/>
+<xsd:element name="pageSize" type="xsd:int" minOccurs="1" maxOccurs="1"/></xsd:sequence></xsd:complexType></xsd:element>
+<xsd:element name="CreateEvent"><xsd:complexType><xsd:sequence><xsd:element name="institutionId" type="xsd:string" minOccurs="1" maxOccurs="1"/>
+<xsd:element name="payload" type="tns:EventInput" minOccurs="1" maxOccurs="1"/></xsd:sequence></xsd:complexType></xsd:element>
+<xsd:element name="CreateEventResponse"><xsd:complexType><xsd:sequence><xsd:element name="event" type="tns:EventRecord" minOccurs="1" maxOccurs="1"/></xsd:sequence></xsd:complexType></xsd:element>
+<xsd:element name="UpdateEvent"><xsd:complexType><xsd:sequence><xsd:element name="institutionId" type="xsd:string" minOccurs="1" maxOccurs="1"/>
+<xsd:element name="eventId" type="xsd:string" minOccurs="1" maxOccurs="1"/>
+<xsd:element name="expectedVersion" type="xsd:int" minOccurs="1" maxOccurs="1"/>
+<xsd:element name="payload" type="tns:EventInput" minOccurs="1" maxOccurs="1"/></xsd:sequence></xsd:complexType></xsd:element>
+<xsd:element name="UpdateEventResponse"><xsd:complexType><xsd:sequence><xsd:element name="event" type="tns:EventRecord" minOccurs="1" maxOccurs="1"/></xsd:sequence></xsd:complexType></xsd:element>
+<xsd:element name="PublishEvent"><xsd:complexType><xsd:sequence><xsd:element name="institutionId" type="xsd:string" minOccurs="1" maxOccurs="1"/>
+<xsd:element name="eventId" type="xsd:string" minOccurs="1" maxOccurs="1"/>
+<xsd:element name="expectedVersion" type="xsd:int" minOccurs="1" maxOccurs="1"/></xsd:sequence></xsd:complexType></xsd:element>
+<xsd:element name="PublishEventResponse"><xsd:complexType><xsd:sequence><xsd:element name="event" type="tns:EventRecord" minOccurs="1" maxOccurs="1"/></xsd:sequence></xsd:complexType></xsd:element>
+<xsd:element name="CancelEvent"><xsd:complexType><xsd:sequence><xsd:element name="institutionId" type="xsd:string" minOccurs="1" maxOccurs="1"/>
+<xsd:element name="eventId" type="xsd:string" minOccurs="1" maxOccurs="1"/>
+<xsd:element name="expectedVersion" type="xsd:int" minOccurs="1" maxOccurs="1"/>
+<xsd:element name="reason" type="xsd:string" minOccurs="0" maxOccurs="1"/></xsd:sequence></xsd:complexType></xsd:element>
+<xsd:element name="CancelEventResponse"><xsd:complexType><xsd:sequence><xsd:element name="event" type="tns:EventRecord" minOccurs="1" maxOccurs="1"/></xsd:sequence></xsd:complexType></xsd:element>
+<xsd:element name="ArchiveEvent"><xsd:complexType><xsd:sequence><xsd:element name="institutionId" type="xsd:string" minOccurs="1" maxOccurs="1"/>
+<xsd:element name="eventId" type="xsd:string" minOccurs="1" maxOccurs="1"/>
+<xsd:element name="expectedVersion" type="xsd:int" minOccurs="1" maxOccurs="1"/></xsd:sequence></xsd:complexType></xsd:element>
+<xsd:element name="ArchiveEventResponse"><xsd:complexType><xsd:sequence><xsd:element name="event" type="tns:EventRecord" minOccurs="1" maxOccurs="1"/></xsd:sequence></xsd:complexType></xsd:element>
+<xsd:element name="GetStatistics"><xsd:complexType><xsd:sequence><xsd:element name="institutionId" type="xsd:string" minOccurs="1" maxOccurs="1"/>
+<xsd:element name="from" type="xsd:string" minOccurs="0" maxOccurs="1"/>
+<xsd:element name="to" type="xsd:string" minOccurs="0" maxOccurs="1"/></xsd:sequence></xsd:complexType></xsd:element>
+<xsd:element name="GetStatisticsResponse"><xsd:complexType><xsd:sequence><xsd:element name="statistics" type="tns:Statistics" minOccurs="1" maxOccurs="1"/></xsd:sequence></xsd:complexType></xsd:element>
+</xsd:schema></types>
+<message name="GetInstitutionRequest"><part name="parameters" element="tns:GetInstitution"/></message>
+<message name="GetInstitutionReply"><part name="parameters" element="tns:GetInstitutionResponse"/></message>
+<message name="ListInstitutionEventsRequest"><part name="parameters" element="tns:ListInstitutionEvents"/></message>
+<message name="ListInstitutionEventsReply"><part name="parameters" element="tns:ListInstitutionEventsResponse"/></message>
+<message name="CreateEventRequest"><part name="parameters" element="tns:CreateEvent"/></message>
+<message name="CreateEventReply"><part name="parameters" element="tns:CreateEventResponse"/></message>
+<message name="UpdateEventRequest"><part name="parameters" element="tns:UpdateEvent"/></message>
+<message name="UpdateEventReply"><part name="parameters" element="tns:UpdateEventResponse"/></message>
+<message name="PublishEventRequest"><part name="parameters" element="tns:PublishEvent"/></message>
+<message name="PublishEventReply"><part name="parameters" element="tns:PublishEventResponse"/></message>
+<message name="CancelEventRequest"><part name="parameters" element="tns:CancelEvent"/></message>
+<message name="CancelEventReply"><part name="parameters" element="tns:CancelEventResponse"/></message>
+<message name="ArchiveEventRequest"><part name="parameters" element="tns:ArchiveEvent"/></message>
+<message name="ArchiveEventReply"><part name="parameters" element="tns:ArchiveEventResponse"/></message>
+<message name="GetStatisticsRequest"><part name="parameters" element="tns:GetStatistics"/></message>
+<message name="GetStatisticsReply"><part name="parameters" element="tns:GetStatisticsResponse"/></message>
+<portType name="InstitutionPortType">
+<operation name="GetInstitution"><input message="tns:GetInstitutionRequest"/><output message="tns:GetInstitutionReply"/></operation>
+<operation name="ListInstitutionEvents"><input message="tns:ListInstitutionEventsRequest"/><output message="tns:ListInstitutionEventsReply"/></operation>
+<operation name="CreateEvent"><input message="tns:CreateEventRequest"/><output message="tns:CreateEventReply"/></operation>
+<operation name="UpdateEvent"><input message="tns:UpdateEventRequest"/><output message="tns:UpdateEventReply"/></operation>
+<operation name="PublishEvent"><input message="tns:PublishEventRequest"/><output message="tns:PublishEventReply"/></operation>
+<operation name="CancelEvent"><input message="tns:CancelEventRequest"/><output message="tns:CancelEventReply"/></operation>
+<operation name="ArchiveEvent"><input message="tns:ArchiveEventRequest"/><output message="tns:ArchiveEventReply"/></operation>
+<operation name="GetStatistics"><input message="tns:GetStatisticsRequest"/><output message="tns:GetStatisticsReply"/></operation>
+</portType><binding name="InstitutionBinding" type="tns:InstitutionPortType"><soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+<operation name="GetInstitution"><soap:operation soapAction="urn:sana-uygun:institution:v1/GetInstitution"/><input><soap:body use="literal"/></input><output><soap:body use="literal"/></output></operation>
+<operation name="ListInstitutionEvents"><soap:operation soapAction="urn:sana-uygun:institution:v1/ListInstitutionEvents"/><input><soap:body use="literal"/></input><output><soap:body use="literal"/></output></operation>
+<operation name="CreateEvent"><soap:operation soapAction="urn:sana-uygun:institution:v1/CreateEvent"/><input><soap:body use="literal"/></input><output><soap:body use="literal"/></output></operation>
+<operation name="UpdateEvent"><soap:operation soapAction="urn:sana-uygun:institution:v1/UpdateEvent"/><input><soap:body use="literal"/></input><output><soap:body use="literal"/></output></operation>
+<operation name="PublishEvent"><soap:operation soapAction="urn:sana-uygun:institution:v1/PublishEvent"/><input><soap:body use="literal"/></input><output><soap:body use="literal"/></output></operation>
+<operation name="CancelEvent"><soap:operation soapAction="urn:sana-uygun:institution:v1/CancelEvent"/><input><soap:body use="literal"/></input><output><soap:body use="literal"/></output></operation>
+<operation name="ArchiveEvent"><soap:operation soapAction="urn:sana-uygun:institution:v1/ArchiveEvent"/><input><soap:body use="literal"/></input><output><soap:body use="literal"/></output></operation>
+<operation name="GetStatistics"><soap:operation soapAction="urn:sana-uygun:institution:v1/GetStatistics"/><input><soap:body use="literal"/></input><output><soap:body use="literal"/></output></operation>
+</binding><service name="InstitutionEventService"><port name="InstitutionPort" binding="tns:InstitutionBinding"><soap:address location="http://localhost:4001/soap"/></port></service>
+</definitions>

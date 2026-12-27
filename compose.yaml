@@ -1,4 +1,7 @@
 name: sana-uygun
+x-node: &node
+  build: .
+  init: true
 services:
   db:
     image: postgres:17.12-bookworm
@@ -6,34 +9,108 @@ services:
       POSTGRES_DB: ${POSTGRES_DB:-sana}
       POSTGRES_USER: ${POSTGRES_USER:-postgres}
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?POSTGRES_PASSWORD gerekli}
-    volumes: ["postgres:/var/lib/postgresql/data"]
+    volumes:
+      - postgres:/var/lib/postgresql/data
     healthcheck:
-      test: ["CMD-SHELL", 'pg_isready -U "$$POSTGRES_USER" -d "$$POSTGRES_DB"']
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U \"$$POSTGRES_USER\" -d \"$$POSTGRES_DB\""]
       interval: 3s
       timeout: 3s
       retries: 20
-  api-gateway:
-    build: .
-    env_file: .env
-    environment: { IN_COMPOSE: "1" }
-    command: ["node", "apps/api-gateway/src/index.ts"]
-    ports: ["127.0.0.1:4000:4000"]
+  migrate:
+    <<: *node
+    command: ["npm", "run", "db:migrate"]
+    environment:
+      IN_COMPOSE: "1"
+      ETKINLIK_IO_TOKEN: ${ETKINLIK_IO_TOKEN:-}
+      DATABASE_MIGRATION_URL: ${DATABASE_MIGRATION_URL}
+      GATEWAY_DB_URL: ${GATEWAY_DB_URL}
+      INSTITUTION_DB_URL: ${INSTITUTION_DB_URL}
+      RECOMMENDATION_DB_URL: ${RECOMMENDATION_DB_URL}
+      WORKER_DB_URL: ${WORKER_DB_URL}
+      REPORT_DB_URL: ${REPORT_DB_URL}
     depends_on:
       db: { condition: service_healthy }
-  migrate:
-    build: .
-    env_file: .env
-    environment: { IN_COMPOSE: "1" }
-    command: ["npm", "run", "db:migrate"]
+  seed:
+    <<: *node
+    command: ["npm", "run", "db:seed"]
+    environment:
+      IN_COMPOSE: "1"
+      DATABASE_MIGRATION_URL: ${DATABASE_MIGRATION_URL}
+      DEMO_PASSWORD: ${DEMO_PASSWORD:-}
+      DEMO_ANCHOR_DATE: ${DEMO_ANCHOR_DATE:-2026-12-14}
+    depends_on:
+      db: { condition: service_healthy }
+  api-gateway:
+    <<: *node
+    command: ["node", "apps/api-gateway/src/index.ts"]
+    environment:
+      IN_COMPOSE: "1"
+      SHOW_DEMO_CATALOG: ${SHOW_DEMO_CATALOG:-0}
+      GATEWAY_DB_URL: ${GATEWAY_DB_URL}
+      REPORT_DB_URL: ${REPORT_DB_URL}
+      JWT_SECRET: ${JWT_SECRET}
+      INSTITUTION_SECRET: ${INSTITUTION_SECRET}
+      RECOMMENDATION_SECRET: ${RECOMMENDATION_SECRET}
+      WEB_ORIGIN: ${WEB_ORIGIN:-http://localhost:5173}
+      INSTITUTION_URL: http://institution-soap:4001/soap
+      RECOMMENDATION_TARGET: recommendation-grpc:50051
+    depends_on:
+      db: { condition: service_healthy }
+      institution-soap: { condition: service_started }
+      recommendation-grpc: { condition: service_started }
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://localhost:4000/health/ready').then(r=>{if(!r.ok)process.exit(1)}).catch(()=>process.exit(1))"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+  institution-soap:
+    <<: *node
+    command: ["node", "services/institution-soap/src/index.ts"]
+    environment:
+      IN_COMPOSE: "1"
+      SHOW_DEMO_CATALOG: ${SHOW_DEMO_CATALOG:-0}
+      INSTITUTION_DB_URL: ${INSTITUTION_DB_URL}
+      INSTITUTION_SECRET: ${INSTITUTION_SECRET}
+    depends_on:
+      db: { condition: service_healthy }
+  recommendation-grpc:
+    <<: *node
+    command: ["node", "services/recommendation-grpc/src/index.ts"]
+    environment:
+      IN_COMPOSE: "1"
+      SHOW_DEMO_CATALOG: ${SHOW_DEMO_CATALOG:-0}
+      RECOMMENDATION_DB_URL: ${RECOMMENDATION_DB_URL}
+      RECOMMENDATION_SECRET: ${RECOMMENDATION_SECRET}
+      WEATHER_BASE_URL: ${WEATHER_BASE_URL:-https://api.open-meteo.com/v1/forecast}
+      ORS_API_KEY: ${ORS_API_KEY:-}
+      ORS_BASE_URL: ${ORS_BASE_URL:-https://api.heigit.org/openrouteservice}
+    depends_on:
+      db: { condition: service_healthy }
+  notification-worker:
+    <<: *node
+    command: ["node", "services/notification-worker/src/index.ts"]
+    environment:
+      IN_COMPOSE: "1"
+      SHOW_DEMO_CATALOG: ${SHOW_DEMO_CATALOG:-0}
+      WORKER_DB_URL: ${WORKER_DB_URL}
     depends_on:
       db: { condition: service_healthy }
   web:
-    build: .
+    <<: *node
+    command: ["npm", "run", "dev", "-w", "@sana/web"]
     environment:
       VITE_GATEWAY_TARGET: http://api-gateway:4000
-    command: ["npm", "run", "dev", "-w", "@sana/web"]
-    ports: ["127.0.0.1:5173:5173"]
+      VITE_PUBLIC_API_BASE: ${VITE_PUBLIC_API_BASE:-/api/v1}
+      VITE_MAP_TILE_URL: ${VITE_MAP_TILE_URL:-}
+      VITE_MAP_ATTRIBUTION: ${VITE_MAP_ATTRIBUTION:-}
+    ports:
+      - "127.0.0.1:${SANA_WEB_PORT:-5173}:5173"
     depends_on:
-      api-gateway: { condition: service_started }
+      api-gateway: { condition: service_healthy }
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:5173/health/ready',{signal:AbortSignal.timeout(3500)}).then(r=>{if(!r.ok)process.exit(1)}).catch(()=>process.exit(1))"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
 volumes:
   postgres:

@@ -1,0 +1,63 @@
+syntax = "proto3";
+package sanauygun.v1;
+
+service RecommendationPlanningService {
+ rpc GetRecommendations (RecommendationRequest) returns (RecommendationReply);
+ rpc ScoreEvent (EventRequest) returns (Candidate);
+ rpc CheckEligibility (EventRequest) returns (Eligibility);
+ rpc GetAlternatives (EventRequest) returns (RecommendationReply);
+ rpc GetGroupRecommendations (GroupRequest) returns (RecommendationReply);
+ rpc GenerateActivityPlan (PlanRequest) returns (PlanReply);
+ rpc GenerateTravelPlan (PlanRequest) returns (PlanReply);
+ rpc ValidatePlan (PlanRequest) returns (PlanReply);
+ rpc CheckConflicts (ConflictRequest) returns (ConflictReply);
+ rpc Ready (ReadyRequest) returns (ReadyReply);
+}
+enum EligibilityStatus { UNSPECIFIED = 0; ELIGIBLE = 1; INELIGIBLE = 2; NEEDS_REVIEW = 3; }
+message Eligibility { EligibilityStatus status = 1; repeated string reasons = 2; }
+message EventRequest { string event_id = 1; }
+message GroupRequest { string group_id = 1; string city_id = 2; }
+message RecommendationRequest {
+ string city_id = 1; string category_id = 2; int32 limit = 3; optional int64 max_fee_minor = 4;
+}
+message Candidate {
+ string event_id = 1; string title = 2; string starts_at = 3; string institution_name = 4;
+ string category_name = 5; optional int64 fee_minor = 6; optional double distance_km = 7;
+ Eligibility eligibility = 8; optional int32 score = 9; map<string,double> breakdown = 10;
+ repeated string reasons = 11; repeated string unknown = 12; bool demo = 13; string preference_status = 14;
+ string application_state = 15; string weather_state = 16; string time_precision = 17;
+}
+message RecommendationReply { repeated Candidate items = 1; repeated Candidate review = 2; string algorithm_version = 3; }
+message ReadyRequest {}
+message ReadyReply { bool ready = 1; }
+message Point { double longitude = 1; double latitude = 2; }
+message PlanItem {
+ oneof target { string event_id = 1; string place_id = 2; }
+ string starts_at = 3; string ends_at = 4; optional int64 fee_minor = 5; optional int32 event_version = 6;
+ optional int32 travel_seconds = 7; optional int64 travel_cost_minor = 8; string title = 9;
+ Point point = 10; string venue_id = 11; bool demo = 12; optional double travel_distance_m = 13;
+ string venue_name = 14;
+}
+message RouteSegment { repeated Point points = 1; }
+message Itinerary {
+ repeated PlanItem items = 1; repeated string warnings = 2; int64 known_total_minor = 3;
+ bool transport_unknown = 4;
+}
+message PlanRequest {
+ string city_id = 1; string start_date = 2; string end_date = 3; string local_start = 4; string local_end = 5;
+ optional int64 budget_minor = 6; string budget_scope = 7; string transport_mode = 8;
+ string group_id = 9; repeated PlanItem items = 10; bool free_first = 11; Point origin = 12;
+ Point destination = 13; string kind = 14; repeated string category_ids = 15;
+ optional int64 transport_estimate_minor = 16;
+}
+message PlanReply {
+ repeated PlanItem items = 1; repeated string warnings = 2; int64 known_total_minor = 3;
+ bool transport_unknown = 4; repeated Point route = 5; string route_state = 6;
+ optional int32 group_version = 7; repeated Candidate review = 8; string calendar_stamp = 9;
+ repeated Candidate alternatives = 10;
+ repeated Itinerary itineraries = 11;
+ repeated RouteSegment route_segments = 12;
+}
+message ConflictRequest { string event_id = 1; }
+message ConflictItem { string event_id = 1; string title = 2; string starts_at = 3; string ends_at = 4; string type = 5; }
+message ConflictReply { repeated ConflictItem conflicts = 1; bool transport_unknown = 2; }
