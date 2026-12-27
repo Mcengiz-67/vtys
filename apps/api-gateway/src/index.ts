@@ -8,6 +8,7 @@ import { context,handleError,pool } from './http.ts'
 import { auth } from './auth.ts'
 import { catalog } from './catalog.ts'
 import { institutions } from './institutions.ts'
+import { adminRoutes } from './admin.ts'
 import { recommendationRoutes,rpc } from './recommendations.ts'
 import { activities } from './activity.ts'
 import { groupRoutes } from './groups.ts'
@@ -32,6 +33,7 @@ api.get('/health/live',(_req,res)=>res.json({status:'live'}))
 api.get('/health/ready',ready)
 api.use('/auth',auth)
 api.use(catalog,institutions,recommendationRoutes,activities,groupRoutes,planRoutes)
+api.use('/admin',adminRoutes)
 app.use('/api/v1',api)
 const specification=parse(await readFile(new URL('../../../packages/contracts/openapi.yaml',import.meta.url),'utf8'))
 app.get('/api/openapi.json',(_req,res)=>res.json(specification))
