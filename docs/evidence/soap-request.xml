@@ -1,1 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?><soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"  xmlns:tns="urn:sana-uygun:institution:v1"><soap:Body><GetInstitution xmlns="urn:sana-uygun:institution:v1"><institutionId>f37120a7-0d53-b2fb-7a64-a072770992fb</institutionId></GetInstitution></soap:Body></soap:Envelope>

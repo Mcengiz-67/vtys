@@ -16,7 +16,6 @@
     "apps/api-gateway/**/*.ts",
     "services/**/*.ts",
     "packages/**/*.ts",
-    "db/**/*.ts",
-    "tests/**/*.ts"
+    "db/**/*.ts"
   ]
 }
