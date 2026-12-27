@@ -1,0 +1,797 @@
+
+> sana-uygun@0.1.0 test:compose:runtime
+> node --test tests/compose.runtime.test.mjs
+
+NAME      IMAGE     COMMAND   SERVICE   CREATED   STATUS    PORTS
+ Image postgres:17.12-bookworm Pulling 
+ e4f41589f5ae Pulling fs layer 0B
+ e82bd47ce1ad Pulling fs layer 0B
+ 2c19f8cb75f9 Pulling fs layer 0B
+ 65b3d2b711b4 Pulling fs layer 0B
+ bd601577229d Pulling fs layer 0B
+ 0c806bf4269e Pulling fs layer 0B
+ b1dd3d113aab Pulling fs layer 0B
+ 24397a51b4bb Pulling fs layer 0B
+ b3fe295a0def Pulling fs layer 0B
+ 61e9934b38e3 Pulling fs layer 0B
+ 273a40752861 Pulling fs layer 0B
+ 5becdd7eb439 Pulling fs layer 0B
+ fc6c6c6e80da Pulling fs layer 0B
+ 0c806bf4269e Downloading 1.049MB
+ 0c806bf4269e Downloading 1.049MB
+ e4f41589f5ae Downloading 1.049MB
+ 0c806bf4269e Downloading 2.097MB
+ bd601577229d Downloading 1.049MB
+ e4f41589f5ae Download complete 0B
+ 0c806bf4269e Downloading 3.146MB
+ bd601577229d Downloading 1.049MB
+ e82bd47ce1ad Download complete 0B
+ 0c806bf4269e Downloading 3.146MB
+ bd601577229d Downloading 2.097MB
+ 0c806bf4269e Downloading 4.194MB
+ bd601577229d Downloading 2.097MB
+ 65b3d2b711b4 Downloading 3.139kB
+ 0c806bf4269e Downloading 5.243MB
+ bd601577229d Downloading 2.097MB
+ 65b3d2b711b4 Download complete 0B
+ 0c806bf4269e Downloading 5.243MB
+ bd601577229d Downloading 3.146MB
+ 0c806bf4269e Downloading 6.291MB
+ bd601577229d Downloading 3.146MB
+ 0c806bf4269e Downloading 7.34MB
+ bd601577229d Downloading 4.194MB
+ 24397a51b4bb Download complete 0B
+ 0c806bf4269e Downloading 7.34MB
+ bd601577229d Download complete 0B
+ 0c806bf4269e Downloading 8.389MB
+ b3fe295a0def Download complete 0B
+ 0c806bf4269e Downloading 9.437MB
+ 0c806bf4269e Downloading 9.437MB
+ 2c19f8cb75f9 Downloading 1.049MB
+ 0c806bf4269e Downloading 10.49MB
+ 2c19f8cb75f9 Downloading 1.049MB
+ 0c806bf4269e Downloading 11.53MB
+ 2c19f8cb75f9 Downloading 1.049MB
+ 0c806bf4269e Downloading 11.53MB
+ 2c19f8cb75f9 Downloading 2.097MB
+ 0c806bf4269e Downloading 12.58MB
+ 2c19f8cb75f9 Downloading 2.097MB
+ 0c806bf4269e Downloading 12.58MB
+ 2c19f8cb75f9 Downloading 3.146MB
+ 0c806bf4269e Downloading 13.63MB
+ 2c19f8cb75f9 Downloading 3.146MB
+ 0c806bf4269e Downloading 13.63MB
+ 2c19f8cb75f9 Downloading 4.194MB
+ b1dd3d113aab Downloading 1.049MB
+ 0c806bf4269e Downloading 14.68MB
+ 2c19f8cb75f9 Downloading 4.194MB
+ b1dd3d113aab Downloading 1.049MB
+ 0c806bf4269e Downloading 14.68MB
+ 2c19f8cb75f9 Downloading 5.243MB
+ 0c806bf4269e Downloading 14.68MB
+ 2c19f8cb75f9 Downloading 5.243MB
+ b1dd3d113aab Downloading 1.049MB
+ 0c806bf4269e Downloading 15.73MB
+ 2c19f8cb75f9 Downloading 6.291MB
+ b1dd3d113aab Downloading 1.049MB
+ b1dd3d113aab Downloading 1.049MB
+ 0c806bf4269e Downloading 15.73MB
+ 2c19f8cb75f9 Downloading 6.291MB
+ b1dd3d113aab Downloading 2.097MB
+ 0c806bf4269e Downloading 15.73MB
+ 2c19f8cb75f9 Downloading 6.291MB
+ b1dd3d113aab Downloading 2.097MB
+ 0c806bf4269e Downloading 16.78MB
+ 2c19f8cb75f9 Downloading 7.34MB
+ 0c806bf4269e Downloading 16.78MB
+ 2c19f8cb75f9 Downloading 8.066MB
+ b1dd3d113aab Downloading 2.097MB
+ b1dd3d113aab Downloading 2.097MB
+ 0c806bf4269e Downloading 17.83MB
+ 2c19f8cb75f9 Download complete 0B
+ 0c806bf4269e Downloading 17.83MB
+ 61e9934b38e3 Download complete 0B
+ b1dd3d113aab Downloading 2.097MB
+ b1dd3d113aab Downloading 3.146MB
+ 0c806bf4269e Downloading 18.87MB
+ b1dd3d113aab Downloading 3.146MB
+ 0c806bf4269e Downloading 18.87MB
+ b1dd3d113aab Downloading 3.146MB
+ 0c806bf4269e Downloading 19.92MB
+ 0c806bf4269e Downloading 19.92MB
+ 273a40752861 Downloading 1.049MB
+ b1dd3d113aab Downloading 3.146MB
+ 273a40752861 Download complete 0B
+ b1dd3d113aab Downloading 4.194MB
+ 0c806bf4269e Downloading 20.97MB
+ b1dd3d113aab Downloading 4.194MB
+ 0c806bf4269e Downloading 20.97MB
+ fc6c6c6e80da Download complete 0B
+ b1dd3d113aab Downloading 4.194MB
+ 0c806bf4269e Downloading 22.02MB
+ 5becdd7eb439 Download complete 0B
+ b1dd3d113aab Downloading 5.243MB
+ 0c806bf4269e Downloading 23.07MB
+ 0c806bf4269e Downloading 24.12MB
+ b1dd3d113aab Downloading 5.243MB
+ b1dd3d113aab Downloading 5.243MB
+ 0c806bf4269e Downloading 24.12MB
+ b1dd3d113aab Downloading 6.291MB
+ 0c806bf4269e Downloading 25.17MB
+ b1dd3d113aab Downloading 6.291MB
+ 0c806bf4269e Downloading 26.21MB
+ b1dd3d113aab Downloading 6.291MB
+ 0c806bf4269e Downloading 26.21MB
+ b1dd3d113aab Downloading 7.34MB
+ 0c806bf4269e Downloading 27.26MB
+ b1dd3d113aab Downloading 7.34MB
+ 0c806bf4269e Downloading 28.31MB
+ b1dd3d113aab Downloading 7.34MB
+ dbfa67207721 Downloading 1.049MB
+ 0c806bf4269e Downloading 28.31MB
+ 0c806bf4269e Downloading 29.36MB
+ b1dd3d113aab Downloading 8.389MB
+ dbfa67207721 Downloading 1.049MB
+ dbfa67207721 Downloading 1.049MB
+ 0c806bf4269e Downloading 29.36MB
+ b1dd3d113aab Downloading 8.389MB
+ b1dd3d113aab Downloading 8.389MB
+ dbfa67207721 Downloading 2.097MB
+ 0c806bf4269e Downloading 30.41MB
+ 0c806bf4269e Downloading 30.41MB
+ b1dd3d113aab Downloading 8.389MB
+ dbfa67207721 Downloading 2.097MB
+ b1dd3d113aab Downloading 9.437MB
+ dbfa67207721 Downloading 3.146MB
+ 0c806bf4269e Downloading 31.46MB
+ dbfa67207721 Downloading 3.146MB
+ 0c806bf4269e Downloading 31.46MB
+ b1dd3d113aab Downloading 9.437MB
+ b1dd3d113aab Downloading 9.437MB
+ dbfa67207721 Downloading 3.146MB
+ 0c806bf4269e Downloading 32.51MB
+ b1dd3d113aab Downloading 10.49MB
+ dbfa67207721 Downloading 4.194MB
+ 0c806bf4269e Downloading 32.51MB
+ b1dd3d113aab Downloading 10.49MB
+ dbfa67207721 Downloading 4.194MB
+ 0c806bf4269e Downloading 32.51MB
+ b1dd3d113aab Downloading 10.49MB
+ dbfa67207721 Downloading 5.243MB
+ 0c806bf4269e Downloading 33.55MB
+ b1dd3d113aab Downloading 10.49MB
+ dbfa67207721 Downloading 5.243MB
+ 0c806bf4269e Downloading 33.55MB
+ b1dd3d113aab Downloading 11.53MB
+ dbfa67207721 Downloading 5.243MB
+ 0c806bf4269e Downloading 33.55MB
+ b1dd3d113aab Downloading 11.53MB
+ dbfa67207721 Download complete 0B
+ 0c806bf4269e Downloading 34.6MB
+ b1dd3d113aab Downloading 11.53MB
+ 0c806bf4269e Downloading 35.65MB
+ 77b45afda397 Download complete 0B
+ 0c806bf4269e Downloading 35.65MB
+ b1dd3d113aab Downloading 12.58MB
+ 0c806bf4269e Downloading 36.7MB
+ b1dd3d113aab Downloading 12.58MB
+ b1dd3d113aab Downloading 12.58MB
+ 0c806bf4269e Downloading 36.7MB
+ b1dd3d113aab Downloading 13.63MB
+ 0c806bf4269e Downloading 37.75MB
+ 0c806bf4269e Downloading 38.8MB
+ b1dd3d113aab Downloading 13.63MB
+ b1dd3d113aab Downloading 14.68MB
+ 0c806bf4269e Downloading 39.85MB
+ 0c806bf4269e Downloading 39.85MB
+ b1dd3d113aab Downloading 14.68MB
+ 0c806bf4269e Downloading 40.89MB
+ b1dd3d113aab Downloading 14.68MB
+ b1dd3d113aab Downloading 15.73MB
+ 0c806bf4269e Downloading 41.94MB
+ 0c806bf4269e Downloading 42.99MB
+ b1dd3d113aab Downloading 15.73MB
+ b1dd3d113aab Downloading 16.78MB
+ 0c806bf4269e Downloading 42.99MB
+ b1dd3d113aab Downloading 16.78MB
+ 0c806bf4269e Downloading 44.04MB
+ b1dd3d113aab Downloading 17.83MB
+ 0c806bf4269e Downloading 45.09MB
+ b1dd3d113aab Downloading 17.83MB
+ 0c806bf4269e Downloading 45.09MB
+ b1dd3d113aab Downloading 17.83MB
+ 0c806bf4269e Downloading 46.14MB
+ b1dd3d113aab Downloading 18.87MB
+ 0c806bf4269e Downloading 47.19MB
+ b1dd3d113aab Downloading 18.87MB
+ 0c806bf4269e Downloading 47.19MB
+ b1dd3d113aab Downloading 19.92MB
+ 0c806bf4269e Downloading 48.23MB
+ b1dd3d113aab Downloading 19.92MB
+ 0c806bf4269e Downloading 49.28MB
+ b1dd3d113aab Downloading 20.97MB
+ 0c806bf4269e Downloading 49.28MB
+ 0c806bf4269e Downloading 50.33MB
+ b1dd3d113aab Downloading 20.97MB
+ b1dd3d113aab Downloading 20.97MB
+ 0c806bf4269e Downloading 51.38MB
+ 0c806bf4269e Downloading 51.38MB
+ b1dd3d113aab Downloading 22.02MB
+ b1dd3d113aab Downloading 22.02MB
+ 0c806bf4269e Downloading 51.38MB
+ 0c806bf4269e Downloading 52.43MB
+ b1dd3d113aab Downloading 22.02MB
+ b1dd3d113aab Downloading 23.07MB
+ 0c806bf4269e Downloading 53.48MB
+ 0c806bf4269e Downloading 53.48MB
+ b1dd3d113aab Downloading 23.07MB
+ b1dd3d113aab Downloading 24.12MB
+ 0c806bf4269e Downloading 54.53MB
+ b1dd3d113aab Downloading 24.12MB
+ 0c806bf4269e Downloading 55.57MB
+ b1dd3d113aab Downloading 24.12MB
+ 0c806bf4269e Downloading 56.62MB
+ b1dd3d113aab Downloading 25.17MB
+ 0c806bf4269e Downloading 56.62MB
+ b1dd3d113aab Downloading 25.17MB
+ 0c806bf4269e Downloading 57.67MB
+ b1dd3d113aab Downloading 26.21MB
+ 0c806bf4269e Downloading 57.67MB
+ b1dd3d113aab Downloading 26.21MB
+ 0c806bf4269e Downloading 58.72MB
+ b1dd3d113aab Downloading 26.21MB
+ 0c806bf4269e Downloading 59.77MB
+ b1dd3d113aab Downloading 26.21MB
+ 0c806bf4269e Downloading 60.82MB
+ 0c806bf4269e Downloading 60.82MB
+ b1dd3d113aab Downloading 27.26MB
+ 0c806bf4269e Downloading 60.82MB
+ b1dd3d113aab Downloading 27.26MB
+ 0c806bf4269e Downloading 61.87MB
+ b1dd3d113aab Download complete 0B
+ 0c806bf4269e Downloading 62.91MB
+ b1dd3d113aab Extracting 1B
+ 0c806bf4269e Downloading 63.96MB
+ b1dd3d113aab Extracting 1B
+ 0c806bf4269e Downloading 65.01MB
+ b1dd3d113aab Extracting 1B
+ 0c806bf4269e Downloading 66.06MB
+ b1dd3d113aab Extracting 1B
+ 0c806bf4269e Downloading 67.11MB
+ b1dd3d113aab Extracting 1B
+ 0c806bf4269e Downloading 68.16MB
+ 24397a51b4bb Pull complete 0B
+ b1dd3d113aab Pull complete 0B
+ 0c806bf4269e Downloading 69.21MB
+ bd601577229d Pull complete 0B
+ 273a40752861 Extracting 1B
+ 0c806bf4269e Downloading 71.3MB
+ 2c19f8cb75f9 Extracting 1B
+ 273a40752861 Pull complete 0B
+ 0c806bf4269e Downloading 72.35MB
+ e4f41589f5ae Pull complete 0B
+ 2c19f8cb75f9 Pull complete 0B
+ 0c806bf4269e Downloading 73.4MB
+ e82bd47ce1ad Pull complete 0B
+ 65b3d2b711b4 Pull complete 0B
+ 0c806bf4269e Downloading 74.45MB
+ 0c806bf4269e Downloading 75.5MB
+ 0c806bf4269e Downloading 76.55MB
+ 0c806bf4269e Downloading 78.64MB
+ 0c806bf4269e Downloading 79.69MB
+ 0c806bf4269e Downloading 80.74MB
+ 0c806bf4269e Downloading 81.79MB
+ 0c806bf4269e Downloading 82.84MB
+ 0c806bf4269e Downloading 83.89MB
+ 0c806bf4269e Downloading 84.93MB
+ 0c806bf4269e Downloading 87.03MB
+ 0c806bf4269e Downloading 88.08MB
+ 0c806bf4269e Downloading 89.13MB
+ 0c806bf4269e Downloading 90.18MB
+ 0c806bf4269e Downloading 91.23MB
+ 0c806bf4269e Downloading 92.27MB
+ 0c806bf4269e Downloading 94.37MB
+ 0c806bf4269e Downloading 95.42MB
+ 0c806bf4269e Downloading 96.47MB
+ 0c806bf4269e Downloading 97.52MB
+ 0c806bf4269e Downloading 98.57MB
+ 0c806bf4269e Downloading 99.61MB
+ 0c806bf4269e Downloading 100.7MB
+ 0c806bf4269e Downloading 102.8MB
+ 0c806bf4269e Downloading 103.8MB
+ 0c806bf4269e Downloading 104.9MB
+ 0c806bf4269e Downloading 105.9MB
+ 0c806bf4269e Downloading 107MB
+ 0c806bf4269e Downloading 108MB
+ 0c806bf4269e Downloading 109.1MB
+ 0c806bf4269e Downloading 111.1MB
+ 0c806bf4269e Downloading 112.2MB
+ 0c806bf4269e Downloading 113.2MB
+ 0c806bf4269e Downloading 114.3MB
+ 0c806bf4269e Downloading 115.3MB
+ 0c806bf4269e Downloading 116.4MB
+ 0c806bf4269e Downloading 118.5MB
+ 0c806bf4269e Downloading 118.5MB
+ 0c806bf4269e Download complete 0B
+ 0c806bf4269e Extracting 1B
+ 0c806bf4269e Extracting 1B
+ 0c806bf4269e Extracting 1B
+ 0c806bf4269e Extracting 1B
+ 0c806bf4269e Extracting 1B
+ 0c806bf4269e Extracting 1B
+ 0c806bf4269e Extracting 1B
+ 0c806bf4269e Extracting 1B
+ 0c806bf4269e Extracting 1B
+ 0c806bf4269e Extracting 1B
+ 0c806bf4269e Extracting 1B
+ 0c806bf4269e Extracting 2B
+ 0c806bf4269e Extracting 2B
+ 0c806bf4269e Extracting 2B
+ b3fe295a0def Pull complete 0B
+ 5becdd7eb439 Pull complete 0B
+ 0c806bf4269e Pull complete 0B
+ 61e9934b38e3 Pull complete 0B
+ fc6c6c6e80da Pull complete 0B
+ Image postgres:17.12-bookworm Pulled 
+ Network sana-check-0cd014561b_default Creating 
+ Volume sana-check-0cd014561b_postgres Creating 
+ Volume sana-check-0cd014561b_postgres Created 
+ Network sana-check-0cd014561b_default Created 
+ Container sana-check-0cd014561b-db-1 Creating 
+ Container sana-check-0cd014561b-db-1 Created 
+ Container sana-check-0cd014561b-db-1 Starting 
+ Container sana-check-0cd014561b-db-1 Started 
+ Container sana-check-0cd014561b-db-1 Waiting 
+ Container sana-check-0cd014561b-db-1 Healthy 
+ Container sana-check-0cd014561b-db-1 Running 
+ Image sana-check-0cd014561b-migrate Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 615B 0.0s done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 156B 0.0s done
+#2 DONE 0.1s
+
+#3 [internal] load metadata for docker.io/library/node:24.16.0-bookworm-slim
+#3 DONE 1.9s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 128B done
+#4 DONE 0.1s
+
+#5 [internal] load build context
+#5 DONE 0.0s
+
+#6 [1/5] FROM docker.io/library/node:24.16.0-bookworm-slim@sha256:2c87ef9bd3c6a3bd4b472b4bec2ce9d16354b0c574f736c476489d09f560a203
+#6 resolve docker.io/library/node:24.16.0-bookworm-slim@sha256:2c87ef9bd3c6a3bd4b472b4bec2ce9d16354b0c574f736c476489d09f560a203 0.0s done
+#6 DONE 0.0s
+
+#6 [1/5] FROM docker.io/library/node:24.16.0-bookworm-slim@sha256:2c87ef9bd3c6a3bd4b472b4bec2ce9d16354b0c574f736c476489d09f560a203
+#6 ...
+
+#5 [internal] load build context
+#5 transferring context: 1.12MB 0.3s done
+#5 DONE 0.5s
+
+#6 [1/5] FROM docker.io/library/node:24.16.0-bookworm-slim@sha256:2c87ef9bd3c6a3bd4b472b4bec2ce9d16354b0c574f736c476489d09f560a203
+#6 sha256:eaa9c9173c9ef8b20c039dc5bd3443296e12edea2c29f4fd1e54b632308b6ea2 447B / 447B 0.2s done
+#6 sha256:6ffbd68daabf04b8cd244120546fd8ce2dc53088120e9810aa9d27646741e8c0 0B / 1.71MB 0.3s
+#6 sha256:11ee7a52d8bb061de25e57356acc8c2019ce9d5e04b0e4a1e42a750c682849b3 0B / 50.09MB 0.2s
+#6 sha256:056cd437495d7fa167e67ad161e02a6b066b4da19b306de2de3a9c7f47825252 0B / 3.31kB 0.2s
+#6 sha256:b9136609bef0128191aa157637b98dd7b98e52154ca60c18258d65957a01c6d0 0B / 28.24MB 0.2s
+#6 sha256:056cd437495d7fa167e67ad161e02a6b066b4da19b306de2de3a9c7f47825252 3.31kB / 3.31kB 0.6s done
+#6 sha256:6ffbd68daabf04b8cd244120546fd8ce2dc53088120e9810aa9d27646741e8c0 1.05MB / 1.71MB 1.4s
+#6 sha256:11ee7a52d8bb061de25e57356acc8c2019ce9d5e04b0e4a1e42a750c682849b3 3.15MB / 50.09MB 1.2s
+#6 sha256:b9136609bef0128191aa157637b98dd7b98e52154ca60c18258d65957a01c6d0 2.10MB / 28.24MB 1.1s
+#6 sha256:6ffbd68daabf04b8cd244120546fd8ce2dc53088120e9810aa9d27646741e8c0 1.71MB / 1.71MB 1.6s done
+#6 sha256:11ee7a52d8bb061de25e57356acc8c2019ce9d5e04b0e4a1e42a750c682849b3 6.29MB / 50.09MB 1.8s
+#6 sha256:b9136609bef0128191aa157637b98dd7b98e52154ca60c18258d65957a01c6d0 4.19MB / 28.24MB 1.5s
+#6 sha256:11ee7a52d8bb061de25e57356acc8c2019ce9d5e04b0e4a1e42a750c682849b3 9.44MB / 50.09MB 2.3s
+#6 sha256:b9136609bef0128191aa157637b98dd7b98e52154ca60c18258d65957a01c6d0 6.29MB / 28.24MB 2.0s
+#6 sha256:b9136609bef0128191aa157637b98dd7b98e52154ca60c18258d65957a01c6d0 8.39MB / 28.24MB 2.3s
+#6 sha256:11ee7a52d8bb061de25e57356acc8c2019ce9d5e04b0e4a1e42a750c682849b3 12.58MB / 50.09MB 2.7s
+#6 sha256:b9136609bef0128191aa157637b98dd7b98e52154ca60c18258d65957a01c6d0 10.49MB / 28.24MB 2.7s
+#6 sha256:11ee7a52d8bb061de25e57356acc8c2019ce9d5e04b0e4a1e42a750c682849b3 15.73MB / 50.09MB 3.3s
+#6 sha256:b9136609bef0128191aa157637b98dd7b98e52154ca60c18258d65957a01c6d0 12.58MB / 28.24MB 3.2s
+#6 sha256:11ee7a52d8bb061de25e57356acc8c2019ce9d5e04b0e4a1e42a750c682849b3 18.87MB / 50.09MB 3.9s
+#6 sha256:b9136609bef0128191aa157637b98dd7b98e52154ca60c18258d65957a01c6d0 14.68MB / 28.24MB 3.8s
+#6 sha256:11ee7a52d8bb061de25e57356acc8c2019ce9d5e04b0e4a1e42a750c682849b3 22.02MB / 50.09MB 4.4s
+#6 sha256:b9136609bef0128191aa157637b98dd7b98e52154ca60c18258d65957a01c6d0 16.78MB / 28.24MB 4.2s
+#6 sha256:11ee7a52d8bb061de25e57356acc8c2019ce9d5e04b0e4a1e42a750c682849b3 25.17MB / 50.09MB 5.0s
+#6 sha256:b9136609bef0128191aa157637b98dd7b98e52154ca60c18258d65957a01c6d0 18.87MB / 28.24MB 4.7s
+#6 sha256:11ee7a52d8bb061de25e57356acc8c2019ce9d5e04b0e4a1e42a750c682849b3 28.31MB / 50.09MB 5.4s
+#6 sha256:b9136609bef0128191aa157637b98dd7b98e52154ca60c18258d65957a01c6d0 20.97MB / 28.24MB 5.1s
+#6 sha256:11ee7a52d8bb061de25e57356acc8c2019ce9d5e04b0e4a1e42a750c682849b3 31.46MB / 50.09MB 6.0s
+#6 sha256:b9136609bef0128191aa157637b98dd7b98e52154ca60c18258d65957a01c6d0 23.07MB / 28.24MB 5.7s
+#6 sha256:11ee7a52d8bb061de25e57356acc8c2019ce9d5e04b0e4a1e42a750c682849b3 34.60MB / 50.09MB 6.5s
+#6 sha256:b9136609bef0128191aa157637b98dd7b98e52154ca60c18258d65957a01c6d0 25.17MB / 28.24MB 6.2s
+#6 sha256:b9136609bef0128191aa157637b98dd7b98e52154ca60c18258d65957a01c6d0 27.26MB / 28.24MB 6.5s
+#6 sha256:b9136609bef0128191aa157637b98dd7b98e52154ca60c18258d65957a01c6d0 28.24MB / 28.24MB 6.7s done
+#6 sha256:11ee7a52d8bb061de25e57356acc8c2019ce9d5e04b0e4a1e42a750c682849b3 37.75MB / 50.09MB 6.9s
+#6 extracting sha256:b9136609bef0128191aa157637b98dd7b98e52154ca60c18258d65957a01c6d0
+#6 extracting sha256:b9136609bef0128191aa157637b98dd7b98e52154ca60c18258d65957a01c6d0 0.5s done
+#6 extracting sha256:056cd437495d7fa167e67ad161e02a6b066b4da19b306de2de3a9c7f47825252 0.0s done
+#6 sha256:11ee7a52d8bb061de25e57356acc8c2019ce9d5e04b0e4a1e42a750c682849b3 41.94MB / 50.09MB 7.5s
+#6 sha256:11ee7a52d8bb061de25e57356acc8c2019ce9d5e04b0e4a1e42a750c682849b3 45.09MB / 50.09MB 7.8s
+#6 sha256:11ee7a52d8bb061de25e57356acc8c2019ce9d5e04b0e4a1e42a750c682849b3 48.23MB / 50.09MB 8.1s
+#6 sha256:11ee7a52d8bb061de25e57356acc8c2019ce9d5e04b0e4a1e42a750c682849b3 50.09MB / 50.09MB 8.4s done
+#6 extracting sha256:11ee7a52d8bb061de25e57356acc8c2019ce9d5e04b0e4a1e42a750c682849b3
+#6 extracting sha256:11ee7a52d8bb061de25e57356acc8c2019ce9d5e04b0e4a1e42a750c682849b3 0.7s done
+#6 DONE 9.4s
+
+#6 [1/5] FROM docker.io/library/node:24.16.0-bookworm-slim@sha256:2c87ef9bd3c6a3bd4b472b4bec2ce9d16354b0c574f736c476489d09f560a203
+#6 extracting sha256:6ffbd68daabf04b8cd244120546fd8ce2dc53088120e9810aa9d27646741e8c0 0.1s done
+#6 extracting sha256:eaa9c9173c9ef8b20c039dc5bd3443296e12edea2c29f4fd1e54b632308b6ea2 0.0s done
+#6 DONE 9.6s
+
+#7 [2/5] WORKDIR /app
+#7 DONE 0.3s
+
+#8 [3/5] RUN chown node:node /app
+#8 DONE 0.3s
+
+#9 [4/5] COPY --chown=node:node . .
+#9 DONE 0.2s
+
+#10 [5/5] RUN npm ci
+#10 3.216 npm warn deprecated eslint@9.39.1: This version is no longer supported. Please see https://eslint.org/version-support for other options.
+#10 6.242 
+#10 6.242 added 412 packages, and audited 422 packages in 6s
+#10 6.243 
+#10 6.243 100 packages are looking for funding
+#10 6.243   run `npm fund` for details
+#10 6.243 
+#10 6.243 found 0 vulnerabilities
+#10 6.245 npm notice
+#10 6.245 npm notice New major version of npm available! 11.13.0 -> 12.2.3
+#10 6.245 npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+#10 6.245 npm notice To update run: npm install -g npm@12.2.3
+#10 6.245 npm notice
+#10 DONE 6.6s
+
+#11 exporting to image
+#11 exporting layers
+#11 exporting layers 5.0s done
+#11 exporting manifest sha256:f86ac8b0e84cb2aa91d96c9cb417470a453ee48644236f506c3e59f890ed4843 0.0s done
+#11 exporting config sha256:f969182c9ba7dd7a7f4b5aaf344aab9868dee1b042ff367b7469e5edc931ae07 0.0s done
+#11 exporting attestation manifest sha256:603c8077352e37071c801f1c9a9057611081f5cc37226d6e578423d3d2fedbd9
+#11 exporting attestation manifest sha256:603c8077352e37071c801f1c9a9057611081f5cc37226d6e578423d3d2fedbd9 0.1s done
+#11 exporting manifest list sha256:23cce07b4005138edf0f2a64c0aef5ce24c6d560e35d43f6224b58fe4c38033a 0.0s done
+#11 naming to docker.io/library/sana-check-0cd014561b-migrate:latest
+#11 naming to docker.io/library/sana-check-0cd014561b-migrate:latest done
+#11 unpacking to docker.io/library/sana-check-0cd014561b-migrate:latest
+#11 unpacking to docker.io/library/sana-check-0cd014561b-migrate:latest 1.5s done
+#11 DONE 6.8s
+
+#12 resolving provenance for metadata file
+#12 DONE 0.0s
+ Image sana-check-0cd014561b-migrate Built 
+ Container sana-check-0cd014561b-db-1 Waiting 
+ Container sana-check-0cd014561b-db-1 Healthy 
+ Container sana-check-0cd014561b-migrate-run-58934ca1637f Creating 
+ Container sana-check-0cd014561b-migrate-run-58934ca1637f Created 
+
+> sana-uygun@0.1.0 db:migrate
+> node --env-file-if-exists=.env db/migrate.ts
+
+.env not found. Continuing without it.
+applied 001_model.sql
+applied 002_routines.sql
+applied 003_permissions.sql
+applied 004_groups.sql
+applied 005_group_calendar.sql
+applied 006_plan_lock.sql
+applied 007_statistics.sql
+applied 008_query_indexes.sql
+applied 009_group_lock.sql
+Migration hazır
+ Container sana-check-0cd014561b-db-1 Running 
+ Image sana-check-0cd014561b-seed Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 603B 0.0s done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 156B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/node:24.16.0-bookworm-slim
+#3 DONE 0.3s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 128B done
+#4 DONE 0.0s
+
+#5 [1/5] FROM docker.io/library/node:24.16.0-bookworm-slim@sha256:2c87ef9bd3c6a3bd4b472b4bec2ce9d16354b0c574f736c476489d09f560a203
+#5 resolve docker.io/library/node:24.16.0-bookworm-slim@sha256:2c87ef9bd3c6a3bd4b472b4bec2ce9d16354b0c574f736c476489d09f560a203 0.0s done
+#5 DONE 0.0s
+
+#6 [internal] load build context
+#6 transferring context: 30.64kB 0.0s done
+#6 DONE 0.0s
+
+#7 [2/5] WORKDIR /app
+#7 CACHED
+
+#8 [3/5] RUN chown node:node /app
+#8 CACHED
+
+#9 [4/5] COPY --chown=node:node . .
+#9 DONE 0.1s
+
+#10 [5/5] RUN npm ci
+#10 3.355 npm warn deprecated eslint@9.39.1: This version is no longer supported. Please see https://eslint.org/version-support for other options.
+#10 10.42 
+#10 10.42 added 412 packages, and audited 422 packages in 10s
+#10 10.42 
+#10 10.42 100 packages are looking for funding
+#10 10.42   run `npm fund` for details
+#10 10.42 
+#10 10.42 found 0 vulnerabilities
+#10 10.43 npm notice
+#10 10.43 npm notice New major version of npm available! 11.13.0 -> 12.2.3
+#10 10.43 npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+#10 10.43 npm notice To update run: npm install -g npm@12.2.3
+#10 10.43 npm notice
+#10 DONE 11.1s
+
+#11 exporting to image
+#11 exporting layers
+#11 exporting layers 4.9s done
+#11 exporting manifest sha256:b32313426b1e429929ca22d49f109d703605a27b08e20c73dfdcfaa489a1c527 0.0s done
+#11 exporting config sha256:116fe1fa701ff3fca43fb293bf90b06bc13242b8d1e48426798a7c072c31b88a 0.0s done
+#11 exporting attestation manifest sha256:12b4433ad4c7e9b8d8c97585b9322705fad1579196749a86e0190356bd206147
+#11 exporting attestation manifest sha256:12b4433ad4c7e9b8d8c97585b9322705fad1579196749a86e0190356bd206147 0.0s done
+#11 exporting manifest list sha256:6d07124139ed64ea1e974d47c89f14a2a61cce4cbf1ba7a6f692e6d24b83eaee 0.0s done
+#11 naming to docker.io/library/sana-check-0cd014561b-seed:latest done
+#11 unpacking to docker.io/library/sana-check-0cd014561b-seed:latest
+#11 unpacking to docker.io/library/sana-check-0cd014561b-seed:latest 1.5s done
+#11 DONE 6.6s
+
+#12 resolving provenance for metadata file
+#12 DONE 0.0s
+ Image sana-check-0cd014561b-seed Built 
+ Container sana-check-0cd014561b-db-1 Waiting 
+ Container sana-check-0cd014561b-db-1 Healthy 
+ Container sana-check-0cd014561b-seed-run-6431ec15583c Creating 
+ Container sana-check-0cd014561b-seed-run-6431ec15583c Created 
+
+> sana-uygun@0.1.0 db:seed
+> node --env-file-if-exists=.env db/seed.ts
+
+.env not found. Continuing without it.
+{
+  cities: '4',
+  categories: '10',
+  demo_institutions: '8',
+  demo_events: '60',
+  demo_places: '20'
+}
+ Image sana-check-0cd014561b-web Building 
+ Image sana-check-0cd014561b-api-gateway Building 
+ Image sana-check-0cd014561b-institution-soap Building 
+ Image sana-check-0cd014561b-recommendation-grpc Building 
+ Image sana-check-0cd014561b-notification-worker Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 2.86kB 0.0s done
+#1 DONE 0.0s
+
+#2 [web internal] load build definition from Dockerfile
+#2 DONE 0.0s
+
+#2 [web internal] load build definition from Dockerfile
+#2 transferring dockerfile: 156B done
+#2 DONE 0.0s
+
+#3 [web internal] load metadata for docker.io/library/node:24.16.0-bookworm-slim
+#3 DONE 0.4s
+
+#4 [web internal] load .dockerignore
+#4 transferring context: 128B done
+#4 DONE 0.0s
+
+#5 [api-gateway internal] load build context
+#5 DONE 0.0s
+
+#6 [api-gateway 1/5] FROM docker.io/library/node:24.16.0-bookworm-slim@sha256:2c87ef9bd3c6a3bd4b472b4bec2ce9d16354b0c574f736c476489d09f560a203
+#6 resolve docker.io/library/node:24.16.0-bookworm-slim@sha256:2c87ef9bd3c6a3bd4b472b4bec2ce9d16354b0c574f736c476489d09f560a203 0.0s done
+#6 resolve docker.io/library/node:24.16.0-bookworm-slim@sha256:2c87ef9bd3c6a3bd4b472b4bec2ce9d16354b0c574f736c476489d09f560a203 0.0s done
+#6 DONE 0.1s
+
+#5 [api-gateway internal] load build context
+#5 transferring context: 33.19kB 0.0s done
+#5 DONE 0.0s
+
+#7 [recommendation-grpc 2/5] WORKDIR /app
+#7 CACHED
+
+#8 [recommendation-grpc 3/5] RUN chown node:node /app
+#8 CACHED
+
+#9 [api-gateway 4/5] COPY --chown=node:node . .
+#9 DONE 0.1s
+
+#10 [api-gateway 5/5] RUN npm ci
+#10 3.230 npm warn deprecated eslint@9.39.1: This version is no longer supported. Please see https://eslint.org/version-support for other options.
+#10 9.534 
+#10 9.534 added 412 packages, and audited 422 packages in 9s
+#10 9.534 
+#10 9.534 100 packages are looking for funding
+#10 9.534   run `npm fund` for details
+#10 9.535 
+#10 9.535 found 0 vulnerabilities
+#10 9.536 npm notice
+#10 9.536 npm notice New major version of npm available! 11.13.0 -> 12.2.3
+#10 9.536 npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+#10 9.536 npm notice To update run: npm install -g npm@12.2.3
+#10 9.536 npm notice
+#10 DONE 10.2s
+
+#11 [institution-soap] exporting to image
+#11 exporting layers
+#11 exporting layers 5.1s done
+#11 exporting manifest sha256:c4a1c2ac90ab849befa6a93ec88055a765ac12ba35874a7dd2f2698f5fe88747
+#11 exporting manifest sha256:c4a1c2ac90ab849befa6a93ec88055a765ac12ba35874a7dd2f2698f5fe88747 0.2s done
+#11 exporting config sha256:5ba9370e4a8154984ae36391a205a937426b62f65583b7bc28468c75b8bde069
+#11 exporting config sha256:5ba9370e4a8154984ae36391a205a937426b62f65583b7bc28468c75b8bde069 0.2s done
+#11 exporting attestation manifest sha256:72a285c6e2c092619e24fbb023b72cb393923620216170e6310bbd86e945e537
+#11 exporting attestation manifest sha256:72a285c6e2c092619e24fbb023b72cb393923620216170e6310bbd86e945e537 0.3s done
+#11 exporting manifest list sha256:4fc687f9dbc2dc85ef27bc9a387c2f195135d53a8259ccaf731e5edb74bea294
+#11 exporting manifest list sha256:4fc687f9dbc2dc85ef27bc9a387c2f195135d53a8259ccaf731e5edb74bea294 0.2s done
+#11 naming to docker.io/library/sana-check-0cd014561b-institution-soap:latest 0.1s done
+#11 unpacking to docker.io/library/sana-check-0cd014561b-institution-soap:latest
+#11 ...
+
+#12 [notification-worker] exporting to image
+#12 exporting layers 5.1s done
+#12 exporting manifest sha256:b22ae22f105104d0af57a3efff0f8e4702f478f55f0616aab686a9c947a076f2 0.2s done
+#12 exporting config sha256:235eaecb2c333bfd671d510349bd0afefc649cb3ed8af7e654db8d5ae90a65eb 0.2s done
+#12 exporting attestation manifest sha256:e68053da121897679dafd2481d4d56f695d7f4b7c9c019c91069611a4d64021b 0.3s done
+#12 exporting manifest list sha256:37f18808e77032fb333f00b075a2dd4ceca5f3da478d130119f11ee1e7155673 0.2s done
+#12 naming to docker.io/library/sana-check-0cd014561b-notification-worker:latest 0.0s done
+#12 unpacking to docker.io/library/sana-check-0cd014561b-notification-worker:latest 2.1s done
+#12 DONE 8.4s
+
+#13 [api-gateway] exporting to image
+#13 exporting layers 5.1s done
+#13 exporting manifest sha256:e56f0f6b5bba4eea548ca660246458c9a4632deb8586a162ed5e3a4ce5c8703a 0.2s done
+#13 exporting config sha256:2739320d6b4312852c446c55fb4b9ce04dd9c3d0e3079cecbd652b102b4fd2bd 0.2s done
+#13 exporting attestation manifest sha256:e972f5b32feaaa99a7bf7f14064c6ef9c8571a47671d30d721825e99ad801189 0.3s done
+#13 exporting manifest list sha256:27c2f805ce671aff8e309ce8df572de98093a75812511f04d8b29e2b2122fe1e 0.2s done
+#13 naming to docker.io/library/sana-check-0cd014561b-api-gateway:latest 0.1s done
+#13 unpacking to docker.io/library/sana-check-0cd014561b-api-gateway:latest 2.1s done
+#13 DONE 8.4s
+
+#11 [institution-soap] exporting to image
+#11 unpacking to docker.io/library/sana-check-0cd014561b-institution-soap:latest 2.1s done
+#11 DONE 8.4s
+
+#14 [recommendation-grpc] exporting to image
+#14 exporting layers 5.2s done
+#14 exporting manifest sha256:6cda849ba3734f06c71acf213ac8dec1f07f592c31e8f672903e76b67c4fa8b4 0.2s done
+#14 exporting config sha256:cc18eddf45e3651e2eb662b3a93d2c4836e9d1f061b331d93e1d44d986058a8c 0.2s done
+#14 exporting attestation manifest sha256:77b0b1fe08f909bdbad70f500dbefa9445dac68486b665609e3ca4095e5a95db 0.2s done
+#14 exporting manifest list sha256:84b409627e0d6155df27ca7bec324b1422cf6a67f92069ff8d376910ff9d909f 0.2s done
+#14 naming to docker.io/library/sana-check-0cd014561b-recommendation-grpc:latest 0.0s done
+#14 unpacking to docker.io/library/sana-check-0cd014561b-recommendation-grpc:latest 2.1s done
+#14 DONE 8.4s
+
+#15 [web] exporting to image
+#15 exporting layers 5.2s done
+#15 exporting manifest sha256:93a7d31967f138b1ea3ea113a62f6c3e174b7c14c1789df85e712074f5ea2dc4 0.2s done
+#15 exporting config sha256:32f7d8e159b9a20576e0746a11dd23d07a2b19868686de0877879a83a02c0d06 0.2s done
+#15 exporting attestation manifest sha256:6e0678a47472dc765008b2da23fcd48359cf8b5041c1e624dbe12d6ddf30e613 0.2s done
+#15 exporting manifest list sha256:9a7db1f47cbdf1713fcdc07c3d691334200a097e6cf1a9cac3b0b99beaba29f8 0.2s done
+#15 naming to docker.io/library/sana-check-0cd014561b-web:latest 0.0s done
+#15 unpacking to docker.io/library/sana-check-0cd014561b-web:latest 2.1s done
+#15 DONE 8.5s
+
+#16 [notification-worker] resolving provenance for metadata file
+#16 DONE 0.4s
+
+#17 [recommendation-grpc] resolving provenance for metadata file
+#17 DONE 0.1s
+
+#18 [api-gateway] resolving provenance for metadata file
+#18 DONE 0.4s
+
+#19 [institution-soap] resolving provenance for metadata file
+#19 DONE 0.2s
+
+#20 [web] resolving provenance for metadata file
+#20 DONE 0.0s
+ Image sana-check-0cd014561b-web Built 
+ Image sana-check-0cd014561b-institution-soap Built 
+ Image sana-check-0cd014561b-notification-worker Built 
+ Image sana-check-0cd014561b-recommendation-grpc Built 
+ Image sana-check-0cd014561b-api-gateway Built 
+ Container sana-check-0cd014561b-db-1 Running 
+ Container sana-check-0cd014561b-institution-soap-1 Creating 
+ Container sana-check-0cd014561b-recommendation-grpc-1 Creating 
+ Container sana-check-0cd014561b-notification-worker-1 Creating 
+ Container sana-check-0cd014561b-institution-soap-1 Created 
+ Container sana-check-0cd014561b-notification-worker-1 Created 
+ Container sana-check-0cd014561b-recommendation-grpc-1 Created 
+ Container sana-check-0cd014561b-api-gateway-1 Creating 
+ Container sana-check-0cd014561b-api-gateway-1 Created 
+ Container sana-check-0cd014561b-web-1 Creating 
+ Container sana-check-0cd014561b-web-1 Created 
+Attaching to api-gateway-1, institution-soap-1, notification-worker-1, recommendation-grpc-1, web-1
+ Container sana-check-0cd014561b-db-1 Waiting 
+ Container sana-check-0cd014561b-db-1 Healthy 
+ Container sana-check-0cd014561b-institution-soap-1 Starting 
+ Container sana-check-0cd014561b-recommendation-grpc-1 Starting 
+ Container sana-check-0cd014561b-notification-worker-1 Starting 
+ Container sana-check-0cd014561b-institution-soap-1 Started 
+ Container sana-check-0cd014561b-recommendation-grpc-1 Started 
+ Container sana-check-0cd014561b-api-gateway-1 Starting 
+ Container sana-check-0cd014561b-notification-worker-1 Started 
+ Container sana-check-0cd014561b-api-gateway-1 Started 
+ Container sana-check-0cd014561b-api-gateway-1 Waiting 
+ Container sana-check-0cd014561b-api-gateway-1 Healthy 
+ Container sana-check-0cd014561b-web-1 Starting 
+ Container sana-check-0cd014561b-web-1 Started 
+ Container sana-check-0cd014561b-db-1 Waiting 
+ Container sana-check-0cd014561b-api-gateway-1 Waiting 
+ Container sana-check-0cd014561b-institution-soap-1 Waiting 
+ Container sana-check-0cd014561b-recommendation-grpc-1 Waiting 
+ Container sana-check-0cd014561b-notification-worker-1 Waiting 
+ Container sana-check-0cd014561b-web-1 Waiting 
+web-1  | 
+web-1  | > dev
+web-1  | > vite --host 0.0.0.0
+web-1  | 
+web-1  | 
+web-1  |   VITE v7.3.8  ready in 224 ms
+web-1  | 
+web-1  |   ➜  Local:   http://localhost:5173/
+web-1  |   ➜  Network: http://172.18.0.7:5173/
+ Container sana-check-0cd014561b-notification-worker-1 Healthy 
+ Container sana-check-0cd014561b-db-1 Healthy 
+ Container sana-check-0cd014561b-recommendation-grpc-1 Healthy 
+ Container sana-check-0cd014561b-api-gateway-1 Healthy 
+ Container sana-check-0cd014561b-institution-soap-1 Healthy 
+ Container sana-check-0cd014561b-web-1 Healthy 
+Compose: sağlık, katalog REST, kurum SOAP ve öneri gRPC akışları geçti.
+ Container sana-check-0cd014561b-web-1 Stopping 
+ Container sana-check-0cd014561b-notification-worker-1 Stopping 
+ Container sana-check-0cd014561b-notification-worker-1 Stopped 
+ Container sana-check-0cd014561b-notification-worker-1 Removing 
+ Container sana-check-0cd014561b-notification-worker-1 Removed 
+ Container sana-check-0cd014561b-web-1 Stopped 
+ Container sana-check-0cd014561b-web-1 Removing 
+ Container sana-check-0cd014561b-web-1 Removed 
+ Container sana-check-0cd014561b-api-gateway-1 Stopping 
+ Container sana-check-0cd014561b-api-gateway-1 Stopped 
+ Container sana-check-0cd014561b-api-gateway-1 Removing 
+ Container sana-check-0cd014561b-api-gateway-1 Removed 
+ Container sana-check-0cd014561b-institution-soap-1 Stopping 
+ Container sana-check-0cd014561b-recommendation-grpc-1 Stopping 
+ Container sana-check-0cd014561b-recommendation-grpc-1 Stopped 
+ Container sana-check-0cd014561b-recommendation-grpc-1 Removing 
+ Container sana-check-0cd014561b-recommendation-grpc-1 Removed 
+ Container sana-check-0cd014561b-institution-soap-1 Stopped 
+ Container sana-check-0cd014561b-institution-soap-1 Removing 
+ Container sana-check-0cd014561b-institution-soap-1 Removed 
+ Container sana-check-0cd014561b-db-1 Stopping 
+ Container sana-check-0cd014561b-db-1 Stopped 
+ Container sana-check-0cd014561b-db-1 Removing 
+ Container sana-check-0cd014561b-db-1 Removed 
+ Volume sana-check-0cd014561b_postgres Removing 
+ Network sana-check-0cd014561b_default Removing 
+ Volume sana-check-0cd014561b_postgres Removed 
+ Network sana-check-0cd014561b_default Removed 
+✔ Sıfırdan Compose kurulumu, sağlık ve uygulama üzerinden REST, SOAP ve gRPC (113925.0519ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 113993.3197
+
+Standart sana-uygun demo projesi README sırasıyla başlatıldı.
+Web HTTP 200, health ready, catalogue 2 items
+Altı servis çalışıyor. Yayımlanan tek port 127.0.0.1:5173.

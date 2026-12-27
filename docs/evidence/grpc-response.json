@@ -1,0 +1,11 @@
+{
+  "transport": "gRPC HTTP/2",
+  "rpc": "CheckEligibility",
+  "fixture": "15–17 yaş bandı, 18+ demo ilan",
+  "eligibility": {
+    "reasons": [
+      "Yaş koşulu"
+    ],
+    "status": "INELIGIBLE"
+  }
+}

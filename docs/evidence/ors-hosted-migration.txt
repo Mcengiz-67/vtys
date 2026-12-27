@@ -1,0 +1,34 @@
+HeiGIT ORS adres geçişi
+
+npm run test:unit -- --reporter=verbose
+ ✓ tests/unit/ors-config.test.ts > HeiGIT rota uç noktası > HTTPS matris isteğini güncel adrese gönderir (undefined) 16ms
+ ✓ tests/unit/ors-config.test.ts > HeiGIT rota uç noktası > HTTPS matris isteğini güncel adrese gönderir (https://api.heigit.org/openrouteservice/) 1ms
+ ✓ tests/unit/ors-config.test.ts > HeiGIT rota uç noktası > HTTPS matris isteğini güncel adrese gönderir (https://api.openrouteservice.org) 1ms
+ ✓ tests/unit/ors-config.test.ts > HeiGIT rota uç noktası > anahtarsız veya geçersiz barındırılan ayarla ağ isteği yapmaz (undefined) 0ms
+ ✓ tests/unit/ors-config.test.ts > HeiGIT rota uç noktası > anahtarsız veya geçersiz barındırılan ayarla ağ isteği yapmaz (https://api.openrouteservice.org) 0ms
+ ✓ tests/unit/ors-config.test.ts > HeiGIT rota uç noktası > anahtarsız veya geçersiz barındırılan ayarla ağ isteği yapmaz (http://api.heigit.org/openrouteservice) 0ms
+ ✓ tests/unit/ors-config.test.ts > HeiGIT rota uç noktası > anahtarsız veya geçersiz barındırılan ayarla ağ isteği yapmaz (https://api.heigit.org) 0ms
+ Test Files  3 passed (3)
+      Tests  15 passed (15)
+
+npm run test:compose:runtime
+Compose: sağlık, katalog REST, kurum SOAP, öneri gRPC ve anahtarsız gezi akışları geçti.
+✔ Sıfırdan Compose kurulumu, sağlık ve uygulama üzerinden REST, SOAP ve gRPC (65518.977ms)
+ℹ tests 1
+ℹ pass 1
+ℹ fail 0
+ℹ skipped 0
+
+Manisa Docker ORS ve sözleşme testleri
+✔ Gerçek OpenRouteService motoru: süre, metre ve GeoJSON çizgisi (82.421715ms)
+✔ Manisa gezi taslağı ve takvim çakışması gerçek ORS sonuçlarını kullanır (208.669418ms)
+✔ Yerel ORS HTTP örneği: matris, GeoJSON, önbellek, kota ve geçersiz yanıt (61.021915ms)
+✔ Gerçek gRPC gezi taslağı, yerel ORS HTTP örneğinden süre ve çizgi alır (1199.818429ms)
+ℹ tests 4
+ℹ pass 4
+ℹ fail 0
+ℹ skipped 0
+
+Microsoft Edge: /gezi → HTTP 200; 5 durak, 613 rota noktası; süre ve harita çizgisi görünür.
+
+Bu çalıştırmada barındırılan canlı test anahtar bekledi. Tamamlanan canlı test ors-hosted-manisa.txt dosyasında.

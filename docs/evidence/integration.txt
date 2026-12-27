@@ -1,0 +1,55 @@
+
+> sana-uygun@0.1.0 test:integration
+> node --env-file-if-exists=.env --test tests/integration/*.test.ts
+
+{
+  worker: 'outbox retry',
+  types: [ { type: 'cancelled', n: 1 }, { type: 'published', n: 1 } ],
+  publishedProcessed: true,
+  read: true
+}
+✔ Bildirim outbox tekrar işlenince tekil kalır ve iptal eski hatırlatmayı üretmez (1468.099ms)
+{
+  provider: 'Open-Meteo',
+  utcHour: '2026-12-14T02:00:00.000Z',
+  precipitationProbability: 0,
+  inside: 0.65,
+  outside: 1
+}
+✔ Canlı Open-Meteo, tarihle eşleşen saat ve açık/kapalı alan bileşeni (391.9289ms)
+✔ Servis kesintisinde SOAP ve gRPC 503, readiness yeniden sınırlandırılır (1413.1108ms)
+{ dateReportZeroCtr: null, travel: 'available', knownItems: 5 }
+✔ Tarihli rapor, sıfır payda ve ORS anahtarsız gezi belirsizliği (206.6511ms)
+Yerel ORS örneği | 481 sn / 271 m | 2 GeoJSON noktası | önbellek, kota ve yanıt doğrulaması geçti
+✔ Yerel ORS HTTP örneği: matris, GeoJSON, önbellek, kota ve geçersiz yanıt (165.8893ms)
+Gerçek gRPC + yerel ORS HTTP örneği | 6 durak | 8 rota noktası
+Bitişik demo takvim saatleri | saat örtüşmesi yok | rota kaynaklı ulaşım çakışması var
+✔ Gerçek gRPC gezi taslağı, yerel ORS HTTP örneğinden süre ve çizgi alır (1245.0693ms)
+✔ REST kayıt, refresh rotation ve tekrar, kişisel izolasyon, arama ve sayfalama (322.6924ms)
+{
+  soap: 'HTTP SOAP XML',
+  operations: [ 'create', 'publish', 'update', 'cancel', 'archive', 'list' ],
+  faults: [ 409, 403 ]
+}
+✔ SOAP WSDL ve gerçek XML yaşam döngüsü, sürüm ve kurum sınırı (414.8518ms)
+{
+  grpc: 'protobuf',
+  eligible: 'ELIGIBLE',
+  ageBoundary: 'INELIGIBLE',
+  manualReview: 'NEEDS_REVIEW',
+  group: 'consent and privacy',
+  plan: 'generated, saved, updated',
+  weather: true
+}
+✔ gRPC öneri, uygunluk, filtre, grup gizliliği ve plan (1062.7116ms)
+{ exposure: 'associated click', pins: 19, checklist: 'isolated' }
+✔ Favori, belge, başvuru ve metrik, takvim, rapor ve harita (306.9079ms)
+✔ Katılım beyanı, hedef düzenleme ve kurum rozeti kamuya yansır (182.0066ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3720.3546

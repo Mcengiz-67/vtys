@@ -1,0 +1,41 @@
+SANA UYGUN · Temiz teslim kurulumu · 20 Aralık 2026
+
+Ortam: Windows PowerShell, Docker Desktop Linux Engine 29.10.1, PostgreSQL 17.12.
+İmaj manifestleri: node:24.16.0-bookworm-slim, postgres:17.12-bookworm ve
+openrouteservice/openrouteservice:v10.2.0, linux/amd64 ve linux/arm64 içerir.
+macOS ve Linux bilgisayarlarında ayrı donanım denemesi yapılmadı.
+
+Sıfırdan kurulum
+18 migration uygulandı. Kullanıcıya özel .env hazırlandı.
+Teslim kataloğu hazır { snapshot: 15805, inserted: 15805, sourceLinks: 15805 }
+CLEAN ZIP REAL: health=ready web=200 swagger=200 cities=81 districts=973 active=15383 detail=Manisa Yeni Yıl Panayırı
+İkinci çalıştırmada inserted=0 ve sourceLinks=0. Var olan katalog değiştirilmedi ve kopya kayıt oluşmadı.
+
+Demo servis çağrıları
+CLEAN ZIP DEMO: REST roles=3 SOAP institution events=15 gRPC recommendations=2 gRPC stops=6 transportUnknown=True
+Vatandaş, kurum ve yönetici girişleri, kurum SOAP ilan listesi ve yönetici raporu döndü.
+Anahtarsız akışta öneri ve plan gRPC üzerinden döndü, ulaşım belirsizliği korundu.
+
+PostgreSQL 17.12 rubriği (test:sql)
+{ server_version_num: '170012', tables: 42, foreign_keys: 65, views: 7 }
+v_active_events 15439
+v_event_details 15864
+v_popular_events 15864
+v_institution_statistics 1
+v_category_statistics 10
+v_platform_statistics 1
+v_masked_users 8
+Raporcu: db_report_reader; maskeli e-posta: a***@example.org; ham erişim: 42501.
+Uygunluk: INELIGIBLE, ELIGIBLE, NEEDS_REVIEW.
+Mesafe: 111.19492664455873; eksik koordinat: null; takvim çakışması: 0.
+CALL: create, update, cancel. Rollback doğrulandı.
+Bütünlük hata kodları: 23514, 23502, 23503, 23505.
+5 test geçti, 0 başarısız.
+
+Paketli Manisa yolu
+CLEAN ZIP LOCAL ORS: HTTP 200 durationSeconds=965.1 distanceMeters=1340.4 points=30
+Paketin OpenStreetMap kesitinden ORS grafiği üretildi ve anahtarsız yürüyüş geometrisi döndü.
+CLEAN ZIP INTEGRATED ROUTE: stops=6 routePoints=386
+CLEAN ZIP WSDL HTTP 200
+Demo ve yerel rota birlikte başlatıldı. Gerçek REST–gRPC–ORS rotası ve SOAP WSDL çağrısı başarılı.
+POSIX başlatma betiği Linux konteynerinde sh -n denetiminden geçti.

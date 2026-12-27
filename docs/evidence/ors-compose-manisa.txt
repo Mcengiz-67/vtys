@@ -1,0 +1,51 @@
+Docker Desktop Compose v5.8.1, openrouteservice/openrouteservice:v10.2.0
+ORS: Manisa OpenStreetMap yol verisi, yürüyüş ve sürüş profilleri.
+Yayımlanan tek port 127.0.0.1:5173. ORS ve PostgreSQL Compose ağında erişilebilir.
+
+docker compose -f compose.yaml -f compose.ors.yaml run --build --rm --no-deps -e DEMO_PASSWORD -e ORS_TEST_SELF_HOSTED=1 -e ORS_TEST_DATASET=manisa -e ORS_BASE_URL=http://ors:8082/ors -e ORS_TEST_APP_BASE=http://api-gateway:4000 migrate npm run test:ors:live
+
+> sana-uygun@0.1.0 test:ors:live
+> node --env-file-if-exists=.env --test tests/external/ors.test.ts
+
+.env not found. Continuing without it.
+.env not found. Continuing without it.
+{
+  provider: 'OpenRouteService self-hosted',
+  dataset: 'Manisa',
+  profile: 'foot-walking',
+  durationSeconds: 1215,
+  distanceMeters: 1687,
+  routePoints: 44
+}
+{
+  provider: 'OpenRouteService self-hosted',
+  dataset: 'Manisa',
+  profile: 'driving-car',
+  durationSeconds: 384,
+  distanceMeters: 2913,
+  routePoints: 77
+}
+✔ Gerçek OpenRouteService motoru: süre, metre ve GeoJSON çizgisi (392.897921ms)
+{
+  flow: 'REST → gRPC → ORS',
+  city: 'Manisa',
+  stops: 5,
+  routePoints: 613,
+  firstLegSeconds: 3751,
+  firstLegMeters: 5210
+}
+{
+  flow: 'REST → gRPC → ORS',
+  calendar: 'Bitişik saatli iki demo etkinlik için ulaşım çakışması'
+}
+✔ Manisa gezi taslağı ve takvim çakışması gerçek ORS sonuçlarını kullanır (379.455274ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 850.000899
+
+Microsoft Edge: /gezi → HTTP 200; 5 durak, 613 rota noktası; süre ve harita çizgisi görünür.

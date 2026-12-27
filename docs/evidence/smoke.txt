@@ -1,0 +1,13 @@
+
+> sana-uygun@0.1.0 test:smoke
+> node --test tests/smoke.test.mjs
+
+✔ gateway live and PostgreSQL ready (108.3701ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 205.4026
