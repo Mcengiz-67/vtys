@@ -1,0 +1,36 @@
+services:
+  ors:
+    image: openrouteservice/openrouteservice:v10.2.0
+    environment:
+      ORS_CONFIG_LOCATION: /home/ors/config/sana-config.yml
+      XMS: 256m
+      XMX: 1g
+    volumes:
+      - type: bind
+        source: ./config/ors-manisa.yaml
+        target: /home/ors/config/sana-config.yml
+        read_only: true
+        bind:
+          create_host_path: false
+      - type: bind
+        source: ${SANA_ORS_OSM_FILE:-./config/data/manisa-roads.osm}
+        target: /home/ors/files/manisa.osm
+        read_only: true
+        bind:
+          create_host_path: false
+      - ors-graphs:/home/ors/graphs
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://127.0.0.1:8082/ors/v2/health | grep -Eq '\"status\"[[:space:]]*:[[:space:]]*\"ready\"'"]
+      interval: 5s
+      timeout: 3s
+      start_period: 30s
+      retries: 24
+  recommendation-grpc:
+    environment:
+      ORS_API_KEY: ""
+      ORS_BASE_URL: http://ors:8082/ors
+    depends_on:
+      ors: { condition: service_healthy }
+
+volumes:
+  ors-graphs:
